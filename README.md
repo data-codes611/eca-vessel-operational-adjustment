@@ -45,6 +45,3 @@ python code/describe_results.py
 
 The auxiliary step requires the separate 2023 inputs. No default process pools the two years. Source providers are NOAA (https://www.noaa.gov/), IMO (https://www.imo.org/), Open-Meteo (https://open-meteo.com/), Natural Earth (https://www.naturalearthdata.com/) and NOAA Office of Coast Survey (https://nauticalcharts.noaa.gov/).
 
-## Validation and interpretation
-
-Published source files are byte-identical to the retained 2025 computational implementation. Syntax, local imports and the local-contrast numerical self-check were checked for this code-only release. Full data-dependent replay is not possible from this code-only repository. Synthetic fixtures in the checks test numerical implementation and are not empirical findings. Spatial and temporal associations are not automatically causal policy effects.
